@@ -14,12 +14,12 @@
         {{ . | markdownify }}
         {{- else }}
         CTO and co-founder of <a href="https://seamless.sg">Seamless XR</a>.
-        I build haptic and sensory systems so clinicians can measure what patients can feel — and so people can get that feeling back.
+        I build haptic and sensory systems that help clinicians measure what patients can feel.
         {{- end }}
       </p>
       <p class="actions">
         <a class="btn btn-primary" href="{{ "/contact/" | relURL }}">Get in touch</a>
-        <a class="btn" href="{{ "/about/" | relURL }}">About me</a>
+        <a class="btn" href="https://seamless.sg" rel="noopener">Visit Seamless XR</a>
       </p>
       {{- with site.Params.profiles }}
       <p class="home-profiles">
@@ -49,21 +49,22 @@
       <li>
         <p class="home-work-meta">Company</p>
         <h3 class="item-title"><a href="https://seamless.sg" rel="noopener">Seamless XR</a></h3>
-        <p>Co-founder and CTO. Artemis is an AI-guided sensory diagnostics platform for point-of-care assessment — objective testing, less paperwork, better follow-up after stroke, neuropathy, and nerve injury.</p>
+        <p>Co-founder and CTO. Artemis is an automated, objective sensory assessment platform, built for clinicians assessing sensation after stroke, neuropathy, and nerve injury.</p>
+        <p class="home-work-recognition">Selected for the Cedars-Sinai and A*STAR Elevate programme · raISE Social Impact Grant Prize, Lee Kuan Yew Global Business Plan Competition · NextLeap 2025 Trailblazing Startup</p>
         <p class="home-work-more"><a href="https://seamless.sg" rel="noopener">Visit seamless.sg <span class="link-arrow link-arrow-diagonal">↗</span></a></p>
       </li>
       <li>
         <p class="home-work-meta">Research</p>
         <h3 class="item-title"><a href="{{ "/research/" | relURL }}">Soft actuators and haptics</a></h3>
-        <p>PhD at NUS on multilayer pneumatic actuators and wearable systems. First-author papers in <em>Soft Robotics</em> and <em>Advanced Intelligent Systems</em>, plus patents on the same hardware family.</p>
+        <p>PhD at NUS on multilayer pneumatic actuators and wearable systems. First-author papers in <em>Soft Robotics</em> and <em>Advanced Intelligent Systems</em>, plus patent applications on the same hardware family.</p>
         {{- $firstAuthor := 0 }}
         {{- range $r.papers }}{{ if hasPrefix .authors "Jonathan W. Ambrose" }}{{ $firstAuthor = add $firstAuthor 1 }}{{ end }}{{ end }}
         <ul class="home-stats">
           <li><strong>{{ len $r.papers }}</strong> papers</li>
           <li><strong>{{ $firstAuthor }}</strong> as first author</li>
-          <li><strong>{{ len $r.patents }}</strong> patents</li>
+          <li><strong>{{ len $r.patents }}</strong> patent applications</li>
         </ul>
-        <p class="home-work-more"><a href="{{ "/research/" | relURL }}">Publications and patents <span class="link-arrow">→</span></a></p>
+        <p class="home-work-more"><a href="{{ "/research/" | relURL }}">Publications and patent applications <span class="link-arrow">→</span></a></p>
       </li>
     </ul>
   </section>

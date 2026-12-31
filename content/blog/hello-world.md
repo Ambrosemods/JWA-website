@@ -1,5 +1,6 @@
 ---
 title: "Hello, world"
+draft: true
 date: 2026-08-11
 tags: ["meta"]
 summary: "Why this site exists and what to expect here."

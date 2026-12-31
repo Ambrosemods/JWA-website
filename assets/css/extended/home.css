@@ -105,6 +105,12 @@ body:has(.home) .main {
   line-height: 1.5;
 }
 
+.home-work .home-work-recognition {
+  margin-top: 0.6rem;
+  font-size: var(--meta-size);
+  color: var(--secondary);
+}
+
 .home-stats {
   display: flex;
   flex-wrap: wrap;

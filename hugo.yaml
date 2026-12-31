@@ -14,8 +14,8 @@ minify:
 params:
   env: production
   title: "Jonathan Ambrose"
-  description: "Jonathan Ambrose — medtech founder, soft robotics PhD, and CTO of Seamless XR. Building AI-guided sensory diagnostics for clinicians."
-  keywords: [Jonathan Ambrose, Seamless XR, medtech founder, soft robotics, haptics, healthcare, sensory diagnostics, CTO]
+  description: "Jonathan Ambrose — medtech founder, soft robotics PhD, and CTO of Seamless XR. Building automated, objective sensory assessment for clinicians."
+  keywords: [Jonathan Ambrose, Seamless XR, medtech founder, soft robotics, haptics, healthcare, sensory assessment, CTO]
   author: "Jonathan Ambrose"
   email: "ambrose.mods@gmail.com"
   defaultTheme: auto
@@ -49,7 +49,7 @@ params:
     kicker: "Medtech founder · CTO · Soft robotics PhD"
     lede: >
       CTO and co-founder of [Seamless XR](https://seamless.sg).
-      I build haptic and sensory systems so clinicians can measure what patients can feel — and so people can get that feeling back.
+      I build haptic and sensory systems that help clinicians measure what patients can feel.
 
   # Shown on the homepage hero and the About page
   profiles:
@@ -78,7 +78,7 @@ menu:
       name: Research
       url: /research/
       weight: 15
-    # Blog is hidden until it has 3+ posts; /blog/ stays live. To bring it back:
+    # Blog is unpublished until it has 3+ posts. To bring it back, remove "draft: true" in content/blog/ and add:
     # - identifier: blog
     #   name: Blog
     #   url: /blog/

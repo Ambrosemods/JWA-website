@@ -3,16 +3,16 @@ title: "About"
 heading: "About me"
 url: "/about/"
 layout: about
-description: "Jonathan Ambrose is a medtech founder, soft robotics PhD, and CTO of Seamless XR — an AI-guided sensory diagnostics company for clinicians."
+description: "Jonathan Ambrose is a medtech founder, soft robotics PhD, and CTO of Seamless XR — a company building automated, objective sensory assessment for clinicians."
 ShowReadingTime: false
 hideSummary: true
 ---
 
-I'm Jonathan Ambrose — a medtech founder, soft robotics PhD, and the CTO & co-founder of [Seamless XR](https://seamless.sg). We build AI-guided sensory diagnostics so clinicians can measure what patients can feel, and so people can get that feeling back.
+I'm Jonathan Ambrose — a medtech founder, soft robotics PhD, and the CTO & co-founder of [Seamless XR](https://seamless.sg). We build automated, objective sensory assessment that helps clinicians measure what patients can feel.
 
 ## Path
 
-I trained as a biomedical engineer at NUS, then stayed for a PhD in Raye Yeow's Evolution Innovation Lab. The work was hardware: multilayer pneumatic actuators, wearable haptics, robots you can reconfigure. That became papers, a family of patents, and then a company.
+I trained as a biomedical engineer at NUS, then stayed for a PhD in Raye Yeow's Evolution Innovation Lab. The work was hardware: multilayer pneumatic actuators, wearable haptics, robots you can reconfigure. That became papers, a family of patent applications, and then a company.
 
 Ajinkya Bhat and I met in that lab. Seamless XR started as XR haptics; in 2024 we turned toward a gap we kept hearing from occupational therapists — sensory assessment that is slow, inconsistent, and paper-heavy. [Artemis](https://seamless.sg) is what we built instead: point-of-care testing, less paperwork, a record you can actually follow.
 
